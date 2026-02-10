@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2: Calendar</title>
+    <style>
+        body {
+            /* Background just to show contrast */
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        .calendar-card {
+            background-color: #ffffff;
+            /* light blue */
+
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            /* Slightly rounded corners */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4a6b8c;
+            /* Muted blue */
+            margin-top: 0;
+            margin-bottom: 30px;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            /* 7 columns for days */
+            gap: 15px 0;
+            /* Row gap 15px, Col gap 0 */
+            text-align: center;
+        }
+
+        .day-name {
+            color: #a0aec0;
+            /* Light grey-blue for Su Mo Tu... */
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .date {
+            color: #5b7086;
+            /* Darker grey-blue for numbers */
+            font-size: 16px;
+            font-weight: 500;
+            padding: 5px;
+            /* To center perfectly if needed */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 30px;
+            width: 30px;
+            margin: 0 auto;
+        }
+
+        /* Hover effect optional, but nice */
+        .date:hover {
+            background-color: #f0f4f8;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="calendar-card">
+        <h2>February 2019</h2>
+
+        <div class="calendar-grid">
+            <!-- Day Names -->
+            <div class="day-name">Su</div>
+            <div class="day-name">Mo</div>
+            <div class="day-name">Tu</div>
+            <div class="day-name">We</div>
+            <div class="day-name">Th</div>
+            <div class="day-name">Fr</div>
+            <div class="day-name">Sa</div>
+
+            <!-- Dates -->
+            <!-- Feb 1, 2019 was a Friday. 
+                
+            -->
+            <!-- Row 1 -->
+            <div></div> <!-- Su -->
+            <div></div> <!-- Mo -->
+            <div></div> <!-- Tu -->
+            <div></div> <!-- We -->
+            <div></div> <!-- Th -->
+            <div class="date">1</div> <!-- Fr -->
+            <div class="date">2</div> <!-- Sa -->
+
+            <!-- Row 2 -->
+            <div class="date">3</div>
+            <div class="date">4</div>
+            <div class="date">5</div>
+            <div class="date">6</div>
+            <div class="date">7</div>
+            <div class="date">8</div>
+            <div class="date">9</div>
+
+            <!-- Row 3 -->
+            <div class="date">10</div>
+            <div class="date">11</div>
+            <div class="date">12</div>
+            <div class="date">13</div>
+            <div class="date">14</div>
+            <div class="date">15</div>
+            <div class="date">16</div>
+
+            <!-- Row 4 -->
+            <div class="date">17</div>
+            <div class="date">18</div>
+            <div class="date">19</div>
+            <div class="date">20</div>
+            <div class="date">21</div>
+            <div class="date">22</div>
+            <div class="date">23</div>
+
+            <!-- Row 5 -->
+            <div class="date">24</div>
+            <div class="date">25</div>
+            <div class="date">26</div>
+            <div class="date">27</div>
+            <div class="date">28</div>
+        </div>
+    </div>
+
+</body>
+
+</html>
